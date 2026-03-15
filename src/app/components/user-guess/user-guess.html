@@ -1,0 +1,11 @@
+<app-game-board (choice)="changeColor($event)"></app-game-board>
+<button class="button1" (click)="startGame()">Start a new game</button>
+<h1>Guess the colors in the appropriate places</h1>
+<div class="guesses">
+    <div class="g color1" [style.fontSize]="fontSize[0]" (click)="choice(0)">{{colors[0]}}</div>
+    <div class="g color2" [style.fontSize]="fontSize[1]" (click)="choice(1)">{{colors[1]}}</div>
+    <div class="g color3" [style.fontSize]="fontSize[2]" (click)="choice(2)">{{colors[2]}}</div>
+    <div class="g color4" [style.fontSize]="fontSize[3]" (click)="choice(3)">{{colors[3]}}</div>
+    <button class="button2" (click)="addGuess()">check</button>
+</div>
+<app-history [count]="x"></app-history>

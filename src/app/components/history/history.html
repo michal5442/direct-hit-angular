@@ -1,0 +1,16 @@
+<div class="history">
+    @for(guess of history;track guess){
+        <div class="guess">
+            <div class="code">
+                <div class="c color1">{{guess.code[0]}}</div>
+                <div class="c color2">{{guess.code[1]}}</div>
+                <div class="c color3">{{guess.code[2]}}</div>
+                <div class="c color4">{{guess.code[3]}}</div>       
+            </div>
+            <div class="points">
+                <div class="p bulls">⚫{{guess.bulls}} bulls</div>
+                <div class="p hits">🔴 {{guess.hits}} hits</div>
+            </div>
+        </div>
+    }
+</div>

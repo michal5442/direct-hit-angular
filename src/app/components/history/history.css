@@ -1,0 +1,41 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.history{
+    width: 60vw;
+    min-height: 40vh;
+    display: flex;
+    flex-direction: column;
+    margin-left: 36vw;
+}
+.guess{
+    width: 60vw;
+    height:12vh;
+    display: flex;
+    flex-direction: row;
+}
+.code{
+    width: 25vw;
+    height: 5vh;
+    display: flex;
+    flex-direction: row;
+}
+.points{
+    width: 10vw;
+    height: 5vh;
+    display: flex;
+    flex-direction: column;
+}
+.p{
+    width: 10vw;
+    height: 2vh;
+    font-size: 1rem;
+    margin-top: 2vh;
+}
+.c{
+    font-size: 4rem;
+}

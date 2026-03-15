@@ -1,0 +1,21 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* overflow-x: hidden; */
+}
+
+.colors{
+    display: flex;
+    flex-direction: row;
+    /* width: 100vw; */
+    height: 10vh;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin-top: 5vh;
+}
+
+.c{
+    font-size: 4rem;
+}
